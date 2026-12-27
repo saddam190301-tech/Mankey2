@@ -1,0 +1,6 @@
+{
+  "name": "System Update",
+  "description": "System Update full screen image viewer service",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
